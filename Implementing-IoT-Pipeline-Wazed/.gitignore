@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+tf-env/
+.venv/
+venv/
+env/
+package-lock.json
+Test.ipynb
+requirements.txt
+package.json
